@@ -4,7 +4,7 @@ We are going to use "Plugin Name" as an example for this demonstration. This plu
 
 
 ## Steps
-1. Add the settings helper class to plugin files
+1. [Add the settings helper class to plugin files] (1-add-the-settings-helper-class-to-plugin-files)
 2. Hook into `admin_menu`
 3. Require settings helper class in callback
 4. Create Config Array and add Menu
