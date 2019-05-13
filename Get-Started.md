@@ -11,7 +11,7 @@ We are going to use "Plugin Name" as an example for this demonstration. This plu
 5. Add Sections to config array
 6. Add Fields to Sections
 7. Pass Config Array to Class Constructor
-8. Final Callback Function Code
+8. [Final Callback Function Code](https://github.com/boospot/boo-settings-helper/wiki/Get-Started#8-final-callback-function-code)
 
 ### 1. Add the settings helper class to plugin files
 
