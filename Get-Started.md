@@ -1,17 +1,17 @@
 ## What we are going to do:
-In this get started document, We are going to clone this repo in your plugin and the use necessary action hooks and code to create plugin settings menu page.
+In this get started document, We are going to clone this repo in your plugin and then use necessary action hooks and code to create plugin settings menu page.
 We are going to use "Plugin Name" as an example for this demonstration. This plugin directory name is also `plugin-name` 
 
 
 ## Steps
-1. [Add the settings helper class to plugin files](#1-add-the-settings-helper-class-to-plugin-files)
-2. [Hook into `admin_menu`](#2-hook-into-admin_menu)
-3. [Require settings helper class in callback](#3-require-settings-helper-class-in-callback)
-4. [Create Config Array and add Menu](#4-create-config-array-and-add-menu)
-5. [Add Sections to config array](#5-add-sections-to-config-array)
-6. [Add Fields to Sections](#6-add-fields-to-sections)
-7. [Pass Config Array to Class Constructor](#7-pass-config-array-to-class-constructor)
-8. [Final Callback Function Code](#8-final-callback-function-code)
+1. Add the settings helper class to plugin files
+2. Hook into `admin_menu`
+3. Require settings helper class in callback
+4. Create Config Array and add Menu
+5. Add Sections to config array
+6. Add Fields to Sections
+7. Pass Config Array to Class Constructor
+8. Final Callback Function Code
 
 ### 1. Add the settings helper class to plugin files
 
@@ -46,9 +46,11 @@ function admin_menu_using_boo_setting_helper_simple() {
 	require_once 'vendor/boo-settings-helper/class-boo-settings-helper.php';
 
 	// Create Config Array
+	$config_array             = array();
 
 
 	// Pass Config Array to Class Constructor
+	$settings_helper = new Boo_Settings_Helper( $config_array );
 
 }
 ```
