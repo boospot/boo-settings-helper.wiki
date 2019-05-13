@@ -4,14 +4,15 @@ We are going to use "Plugin Name" as an example for this demonstration. This plu
 
 
 ## Steps
-1. Add the settings helper class to plugin files
-2. Hook into `admin_menu`
-3. Require settings helper class in callback
-4. Create Config Array and add Menu
-5. Add Sections to config array
-6. Add Fields to Sections
-7. Pass Config Array to Class Constructor
-8. [Final Callback Function Code](https://github.com/boospot/boo-settings-helper/wiki/Get-Started#8-final-callback-function-code)
+
+1. [Add the settings helper class to plugin files](#1-add-the-settings-helper-class-to-plugin-files)
+2. [Hook into `admin_menu`](#2-hook-into-admin_menu)
+3. [Require settings helper class in callback](#3-require-settings-helper-class-in-callback)
+4. [Create Config Array and add Menu](#4-create-config-array-and-add-menu)
+5. [Add Sections to config array](#5-add-sections-to-config-array)
+6. [Add Fields to Sections](#6-add-fields-to-sections)
+7. [Pass Config Array to Class Constructor](#7-pass-config-array-to-class-constructor)
+8. [Final Callback Function Code](#8-final-callback-function-code)
 
 ### 1. Add the settings helper class to plugin files
 
