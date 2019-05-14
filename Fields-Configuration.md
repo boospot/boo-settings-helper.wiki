@@ -32,7 +32,7 @@ This will create a text field in settings page.
 
 Lets Discuss these parameters one-by-one:
 
-##id
+## id
 
 `id` should be unique string for the fields config array. This `id` parameter is used as key to store the options settings in WordPress options table and can be accessed like this:
 
@@ -46,7 +46,7 @@ if the main config array has `prefix` defined (for instance its `bsh_`, then opt
 
 Note: There will be no change in the fields array, only change with the prfix is how the setting are stored in WordPress options table and how we can retrieve them.
 
-##label
+## label
 
 `label` is used as the field label on the Settings page.
 - it should be Text that represent the settings field.
@@ -54,7 +54,7 @@ Note: There will be no change in the fields array, only change with the prfix is
 - Ideally it should have translatable text.
 
 
-##desc
+## desc
 
 `desc` parameter is used to provide necessary description of the field.
 - Description or instructions for the field.
@@ -64,7 +64,8 @@ Note: There will be no change in the fields array, only change with the prfix is
 >Default: empty
 
 
-##type
+## type
+
 `type` is a string parameter used to define the type of parameter to render on settings page.
  
 Available options are:
@@ -87,7 +88,7 @@ Available options are:
 
 >Default: `text`
 
-##placeholder
+## placeholder
 
 `placeholder` is parameter is used to generate the placeholder for the fields that support placeholder attribute.
 
@@ -99,7 +100,7 @@ Available options are:
   + `url`
   + `number`
 
-##default
+## default
 
 `default` parameter is used to provide default value of the field. It is the default value that is returned while using `get_option()` function.
 
@@ -119,8 +120,8 @@ Available options are:
 | checkbox   	| bool   	| true                                	| true value for checked, false for uncheck  	|
 | multicheck 	| array  	| array('check_1','check_2')          	| Sub array of options array for the field   	|
 
+## options
 
-##options
 `options` parameter array allow to configure different options for varying field types.
 
 for instance, 
@@ -152,7 +153,9 @@ alternatively, for `media` field type, this `options` array will be responsible 
      //----
  ),
  ```
-##callback
+
+## callback
+
 `callback` parameter is intended for advance users as this parameter can be used to override the html render for a field and the value for this `callback` parameter will be **function name** that will be used to render the field. Field parameters will be passed to this callback function as an array of parameters.
 
 ```php
