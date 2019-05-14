@@ -22,7 +22,7 @@ array(
 
 ## Required Configurations
 At minimum, You need to define two elements: `id` and `label`. fields array will look like this:
-```
+```php
 array(
     'id'    => 'my_text_field_id',
     'label' => __( 'My Text Field', 'plugin-name' ),
@@ -36,7 +36,9 @@ Lets Discuss these parameters one-by-one:
 
 `id` should be unique string for the fields config array. This `id` parameter is used as key to store the options settings in WordPress options table and can be accessed like this:
 
-``` get_option( 'my_text_field_id' );```
+```php 
+get_option( 'my_text_field_id' );
+```
 
 if the main config array has `prefix` defined (for instance its `bsh_`, then options can be fetched from DB using the function:
 
@@ -153,7 +155,7 @@ alternatively, for `media` field type, this `options` array will be responsible 
 ##callback
 `callback` parameter is intended for advance users as this parameter can be used to override the html render for a field and the value for this `callback` parameter will be **function name** that will be used to render the field. Field parameters will be passed to this callback function as an array of parameters.
 
-```
+```php
 /* field array with callback function name defined */
 
 array(
