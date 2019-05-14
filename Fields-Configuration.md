@@ -2,21 +2,21 @@ Fields Array have a number of options that can be configured. All Fields arrays 
 
 All options of field array will look something like this:
 
-```
+```php
 array(
-    'id'           => 'my_field_unique_id', // string unique
-    'label'        => __( 'My Field Label', 'plugin-name' ), // Text
-    'desc'         => __( 'Some description of my field', 'plugin-name' ),
-    'type'         => '',      // string like: 'select', 'radio' , 'media'
-    'placeholder'  => '',      // string | Text
-    'default'      => '',      // string | array
-    'options'      => array(), // array
-//  'callback'          => '',      // string | array   // Field render callback
-//  'sanitize_callback' => '',      // string | array   
-    'show_in_rest' => true,    // true | false  
-    'class'        => 'my_custom_css_class',  // separate more CSS classes with space     
-    'size'         => 'regular',  // 'small' | 'regular' | 'large' 
-),
+	'id'                => 'my_field_unique_id',                    // string unique
+	'label'             => __( 'My Field Label', 'plugin-name' ),   // Text
+	'desc'              => __( 'Some description', 'plugin-name' ), // Text
+	'type'              => '',          // string like: 'select', 'radio' , 'media'
+	'placeholder'       => '',          // string | Text
+	'default'           => '',          // string | array
+	'options'           => array(),     // array
+	'callback'          => '',          // string | array
+	'sanitize_callback' => '',          // string | array   
+	'show_in_rest'      => true,        // true | false  
+	'class'             => 'my_custom_css_class',                   // css classes     
+	'size'              => 'regular',  // 'small' | 'regular' | 'large' 
+);
 ```
 
 
