@@ -167,7 +167,9 @@ array(
     'callback' => 'plugin_name_my_callback_render_field'
 )
 
-/* Somewhere in the code, this function is defined and it will render the field in settings page */
+/* Somewhere in the code, 
+this function is defined and it will 
+render the field in settings page */
 
 function plugin_name_my_callback_render_field($args){
 	$html = sprintf(
@@ -190,4 +192,21 @@ function plugin_name_my_callback_render_field($args){
 }
 ```
 
+## `sanitize_callback`
+
+ `sanitize_callback` parameter can be used to override the default sanitization of fields input. The value this `sanitize_callback` parameter will be **function name** that will be used to sanitize the field. Field input will be passed as parameter to this function.
  
+```php 
+ /* field array with sanitize_callback function name defined */
+ 
+array(
+	'id'                => 'text_field_custom_sanitize',
+	'label'             => __( 'Field to Custom Sanitize', 'plugin-name' ),
+	'sanitize_callback' => 'abs_int'
+);
+
+// At the time of saving, 
+// input of this number field shall be sanitized 
+// using the function abs_int
+
+```
