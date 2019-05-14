@@ -1,21 +1,43 @@
 Fields Array have a number of options that can be configured. All Fields arrays are sub arrays of main config array under its `fields` array element.
 
-All possible options of field array will look something like this:
+All options of field array will look something like this:
 
 ```
 array(
-    'id'                => 'my_field_unique_id', // string  (Must be unique for one config array
+    // Must be unique for one config array
+    'id'                => 'my_field_unique_id', // string
+    
+    // Field Label  
     'label'             => __( 'My Field Label', 'plugin-name' ), // Text
-    'desc'              => __( 'Some description of my field', 'plugin-name' ), // Text
-    'type'              => '',      // string           (field type name like: 'select', 'radio' , 'media'. Default: 'text')
-    'placeholder'       => '',      // string           (Used for fields where placeholder attribute works)
-    'default'           => '',      // string | array   (Depending upon the field where used)
-    'options'           => array(), // array            (used for: select, radio, multicheck, media)
-//  'callback'          => '',      // string | array   (function name to be used to render field )
-//  'sanitize_callback' => '',      // string | array   (function name to be used for sanitization )
+    
+    // Field Description
+    'desc'              => __( 'Some description of my field', 'plugin-name' ), 
+    
+    // Field Type name like: 'select', 'radio' , 'media'. Default: 'text'
+    'type'              => '',      // string
+    
+    //Used for fields where placeholder attribute works)          
+    'placeholder'       => '',      // string
+    
+     // Default value of field.           
+    'default'           => '',      // string | array
+    
+    // Configurable option used for: select, radio, multicheck, media
+    'options'           => array(), // array
+                
+    // Field render callback function name to be used to render field 
+//  'callback'          => '',      // string | array   
+
+    // Field Sanitization function name to be used for sanitization
+//  'sanitize_callback' => '',      // string | array   
+
     'show_in_rest'      => true,    // true | false     ( Default: true )
-    'class'             => 'my_custom_css_class',       // separate more classes with space
-    'size'              => 'regular',  // 'small' | 'regular' | 'large'  ( Default: 'regular' )
+    
+    // CSS Classes for fields: separate more classes with space
+    'class'             => 'my_custom_css_class',       
+    
+    // Field Size  ( Default: 'regular' )
+    'size'              => 'regular',  // 'small' | 'regular' | 'large' 
 ),
 ```
 
@@ -34,7 +56,7 @@ Lets Discuss these parameters one-by-one:
 
 ##`id`
 
-`id` should be unique string for the fields main array. This `id` parameter is used as key to store the options settings in WordPress options table and can be accessed like this:
+`id` should be unique string for the fields config array. This `id` parameter is used as key to store the options settings in WordPress options table and can be accessed like this:
 
 ``` get_option( 'my_text_field_id' );```
 
