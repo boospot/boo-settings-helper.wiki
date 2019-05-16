@@ -48,10 +48,9 @@ Possible options are `true` or `false`
 ## `menu` 
 `menu` parameter is an array to define menu for the plugin. Details can be found at the wiki page dedicated for menu configuration array. 
 
-Typically, it will look lik this:
+Typically, it will look like this:
 
 ```php
-
 $settings_config_array = array(
     //---
     'menu' => array(
@@ -70,6 +69,126 @@ $settings_config_array = array(
 );
 ``` 
 
+## `sections` 
+`sections` is a required parameter and is an array to define sections for the plugin settings page. Details can be found at the wiki page dedicated for sections configuration array. 
+
+Typically, it will look like this:
+
+```php
+$settings_config_array = array(
+    //---
+    'sections' => array(
+        array(
+            'id'    => 'general_section',
+            'title' => __( 'General Settings', 'plugin-name' ),
+            'desc'  => __( 'Description of general section', 'plugin-name' ),
+        ),
+        array(
+            'id'    => 'advance_section',
+            'title' => __( 'Advanced Settings', 'plugin-name' ),
+            'desc'  => __( 'Description of advanced section', 'plugin-name' )
+        )
+    ),
+    //---
+);
+``` 
+The above code will generate 2 sections. Each of these sections can now hold settings fields.
+It is a required parameter and you must at least have one section for this class to work properly.
+ 
+Section can be converted into tabs using [tabs parameter](#tabs)
+
+## `fields`
+ `fields` is a required parameter and is an array of array to add fields to sections already defined in the `sections` parameter.
+  
+ > child array element should have array key matching the section id 
+ 
+ Typically, it will look like this:
+ 
+ ```php
+ $settings_config_array = array(
+    //---
+    'fields'   => array(
+        'general_section' => array(
+            array(
+                'id'    => 'text_field_id',
+                'label' => __( 'Text Field', 'plugin-name' ),
+            ),
+            array(
+                'id'    => 'color_field_id',
+                'label' => __( 'Color Field', 'plugin-name' ),
+                'type'  => 'color',
+            ),
+        ),
+        'advance_section' => array(
+            array(
+                'id'      => 'select_field_id',
+                'label'   => __( 'A Dropdown Select', 'plugin-name' ),
+                'type'    => 'select',
+                'default' => 'option_2',
+                'options' => array(
+                    'option_1' => 'Option 1',
+                    'option_2' => 'Option 2',
+                    'option_3' => 'Option 3'
+                ),
+            ),
+        )
+    ),
+    //---
+ );
+ ``` 
+ The above code will add total three fields. 
+ `text` and `color` field to the General Section that has the id `general_section`.
+ `select` field shall be added to Advance Section having id `advance_section` that is defined in the `sections` parameter of settings configuration array.
+ 
+ ## `links`
+ `links` is an optional parameter that is used to generate plugin action links.
+ 
+ This parameter can generate three type of links:
+ 
+ - default :  linking to plugin settings page
+ - internal: for internal plugin links
+ - external: for external plugin links
+ 
+ **Simple links array will look like this:**
+ ```php
+ $settings_config_array = array(
+     //---
+    'links' => array(
+        'plugin_basename' => plugin_basename( __FILE__ ),
+        
+        // Simply passing tru will generate default settings link
+        'action_links'    => true,  
+     ),
+     //---
+ );
+ ```
+  **Links array default, external and internal links look like this:**
+  ```php
+  $settings_config_array = array(
+    //---
+    'links'    => array(
+        'plugin_basename' => plugin_basename( __FILE__ ),
+        'action_links'    => array(
+            array(
+                'type' => 'default',
+                'text' => __( 'Configure', 'plugin-name' ),
+            ),
+            array(
+                'type' => 'internal',
+                'text' => __( 'Gravity Forms', 'plugin-name' ),
+                'url'  => 'admin.php?page=gf_edit_forms',
+            ),
+            array(
+                'type' => 'external',
+                'text' => __( 'Github Repo', 'plugin-name' ),
+                'url'  => 'https://github.com/boospot/boo-settings-helper',
+            ),
+        ),
+    )
+    //---
+  );
+  ```
+  The above code will create three plugin action links.
 
 ## Sample Configuration Array
 ```php
