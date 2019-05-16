@@ -56,10 +56,7 @@ function admin_menu_using_boo_helper_simple() {
 						'radio_2' => 'Radio 2',
 						'radio_3' => 'Radio 3'
 					),
-					'default' => array(
-						'radio_1' => 'radio_1',
-						'radio_2' => 'radio_2'
-					)
+					'default' => 'radio_2',
 				),
 				array(
 					'id'      => 'select_field_id',
