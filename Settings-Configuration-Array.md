@@ -46,7 +46,7 @@ Possible options are `true` or `false`
 > Default: false
 
 ## `menu` 
-`menu` parameter is an array to define menu for the plugin. Details can be found at the wiki page dedicated for menu configuration array. 
+`menu` parameter is an array to define menu for the plugin. Details can be found at the wiki page dedicated for [menu configuration](https://github.com/boospot/boo-settings-helper/wiki/Menu-Configuration). 
 
 Typically, it will look like this:
 
