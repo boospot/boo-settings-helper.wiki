@@ -1,5 +1,6 @@
-Here is a Simple Example to show how it works:
-**Note: This example assumes you already have the helper class in plugin files as per the path:  vendor/boo-settings-helper/class-boo-settings-helper.php**
+Here is a Simple Example to show how it works.
+
+> Note: This example assumes you already have the helper class in plugin files as per the path:  `vendor/boo-settings-helper/class-boo-settings-helper.php`
 
 
 ```
