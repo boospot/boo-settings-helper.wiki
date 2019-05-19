@@ -99,6 +99,8 @@ Section can be converted into tabs using [tabs parameter](#tabs)
 
 ## `fields`
  `fields` is a required parameter and is an array of array to add fields to sections already defined in the `sections` parameter.
+ 
+ Details about this parameter can be found on [wiki page dedicated for Fields Configuration](https://github.com/boospot/boo-settings-helper/wiki/Fields-Configuration). 
   
  > child array element should have array key matching the section id 
  
