@@ -14,7 +14,7 @@ function plugin_menu_using_boo_setting_helper_simple() {
 
 	// Create Config Array
 	$settings_config_array             = array();
-	$settings_config_array['prefix']   = 'lion_';
+	$settings_config_array['prefix']   = 'plugin_prefix_';
 	$settings_config_array['tabs']     = true;
 	$settings_config_array['menu']     = array(
 		'page_title' => __( 'Plugin Name Settings', 'plugin-name' ),
