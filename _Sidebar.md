@@ -1,4 +1,6 @@
-[Get Started](https://github.com/boospot/boo-settings-helper/wiki/Get-Started)
+**General**
+- [Home](https://github.com/boospot/boo-settings-helper/wiki)
+- [Get Started](https://github.com/boospot/boo-settings-helper/wiki/Get-Started)
 
 ***
 
